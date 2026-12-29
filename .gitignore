@@ -1,0 +1,13 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+
+.DS_Store
+
+# Personal Claude settings
+CLAUDE.local.md
+.claude/settings.local.json
