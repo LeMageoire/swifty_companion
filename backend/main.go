@@ -5,8 +5,15 @@
  */
 package main
 
-import "fmt"
+import (
+	"log"
+	"os"
+)
 
 func main() {
-	fmt.Println("Hello, World!")
+	_, err := loadConfig(os.Getenv)
+	if err != nil {
+		log.Fatal(err)
+	}
+	// Use the loaded config
 }
